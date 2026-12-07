@@ -28,6 +28,34 @@
     "packaging": "-"
   },
   {
+    "title": "ҚАЗАҚСТАН РЕСПУБЛИКАСЫНЫҢ ТӘУЕЛСІЗДІГІНЕ 35 ЖЫЛ",
+    "title_ru": "ҚАЗАҚСТАН РЕСПУБЛИКАСЫНЫҢ ТӘУЕЛСІЗДІГІНЕ 35 ЖЫЛ",
+    "circulation": 100,
+    "metal": "Ag 925",
+    "price": 0,
+    "prod_date": "2026-12-10",
+    "weight": 350,
+    "nominal": 5000,
+    "quality": "proof",
+    "diameter": 75,
+    "series": "События",
+    "packaging": "-"
+  },
+  {
+    "title": "ҚАЗАҚСТАН РЕСПУБЛИКАСЫНЫҢ ТӘУЕЛСІЗДІГІНЕ 35 ЖЫЛ",
+    "title_ru": "ҚАЗАҚСТАН РЕСПУБЛИКАСЫНЫҢ ТӘУЕЛСІЗДІГІНЕ 35 ЖЫЛ",
+    "circulation": 1000,
+    "metal": "Ag 925",
+    "price": 0,
+    "prod_date": "2026-12-10",
+    "weight": 31.1,
+    "nominal": 1000,
+    "quality": "proof",
+    "diameter": 38.61,
+    "series": "События",
+    "packaging": "-"
+  },
+  {
     "title": "AQYQ",
     "title_ru": "СЕРДОЛИК",
     "circulation": 5000,
