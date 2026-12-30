@@ -1,5 +1,33 @@
 [
   {
+    "title": "JYL MEZGILDERI",
+    "title_ru": "JYL MEZGILDERI",
+    "circulation": 500,
+    "metal": "Ta",
+    "price": 0,
+    "prod_date": "2026-12-30",
+    "weight": 100,
+    "nominal": 2000,
+    "quality": "proof",
+    "diameter": 50,
+    "series": "Растительный мир Казахстана",
+    "packaging": "-"
+  },
+  {
+    "title": "VENUS",
+    "title_ru": "ВЕНЕРА",
+    "circulation": 2000,
+    "metal": "Ag 925",
+    "price": 0,
+    "prod_date": "2026-12-30",
+    "weight": 35,
+    "nominal": 1000,
+    "quality": "proof",
+    "diameter": 38.61,
+    "series": "Планеты Солнечной системы",
+    "packaging": "-"
+  },
+  {
     "title": "GREIG QYZǴALDAǴY",
     "title_ru": "ТЮЛЬПАН ГРЕЙГА",
     "circulation": 1000,
