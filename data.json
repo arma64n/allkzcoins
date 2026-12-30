@@ -1,5 +1,47 @@
 [
   {
+    "title": "QANQYZ",
+    "title_ru": "БОЖЬЯ КОРОВКА",
+    "circulation": 500,
+    "metal": "Ag 925",
+    "price": 0,
+    "prod_date": "2026-12-30",
+    "weight": 100,
+    "nominal": 2000,
+    "quality": "proof",
+    "diameter": 50,
+    "series": "Магические символы",
+    "packaging": "-"
+  },
+  {
+    "title": "QANQYZ",
+    "title_ru": "БОЖЬЯ КОРОВКА",
+    "circulation": 1000,
+    "metal": "Ag 925",
+    "price": 0,
+    "prod_date": "2026-12-30",
+    "weight": 31.1,
+    "nominal": 1000,
+    "quality": "proof",
+    "diameter": 38.61,
+    "series": "Магические символы",
+    "packaging": "-"
+  },
+  {
+    "title": "BAÝYRSAQ",
+    "title_ru": "БАУРСАК",
+    "circulation": 1000,
+    "metal": "Ag 925",
+    "price": 0,
+    "prod_date": "2026-12-30",
+    "weight": 31.1,
+    "nominal": 1000,
+    "quality": "proof",
+    "diameter": 38.61,
+    "series": "Гостеприимство Казахстана",
+    "packaging": "-"
+  },
+  {
     "title": "JYL MEZGILDERI",
     "title_ru": "JYL MEZGILDERI",
     "circulation": 500,
